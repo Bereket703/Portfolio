@@ -44,3 +44,4 @@ if (!name || !email || !message) {
         bar.style.width=percent+'%'
     });
 });
+// well done
