@@ -1,4 +1,5 @@
-testing portfolio
+#testing portfolio and testing git aand github
+
 
 echo "# Portfolio" >> README.md
 git init
